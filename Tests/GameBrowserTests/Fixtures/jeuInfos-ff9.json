@@ -1,0 +1,624 @@
+{
+ "response": {
+  "jeu": {
+   "id": "19256",
+   "romid": "1450547",
+   "notgame": "false",
+   "noms": [
+    {
+     "region": "ss",
+     "text": "Final Fantasy 9"
+    },
+    {
+     "region": "us",
+     "text": "Final Fantasy IX"
+    },
+    {
+     "region": "jp",
+     "text": "Final Fantasy IX"
+    },
+    {
+     "region": "eu",
+     "text": "Final Fantasy IX"
+    }
+   ],
+   "cloneof": "0",
+   "systeme": {
+    "id": "57",
+    "text": "Playstation"
+   },
+   "editeur": {
+    "id": "34062",
+    "text": "Squaresoft"
+   },
+   "developpeur": {
+    "id": "34062",
+    "text": "Squaresoft"
+   },
+   "joueurs": {
+    "text": "1"
+   },
+   "note": {
+    "text": "19"
+   },
+   "topstaff": "0",
+   "rotation": "0",
+   "synopsis": [
+    {
+     "langue": "en",
+     "text": "Corruption -- the root of all evil. Alexandria's Queen Brahne was once presented as a noble and caring ruler, who would throw lavish festivals to show appreciation for her supporters. Recently, she became involved in secretive deals with mysterious people. Matters took a turn for the worse when a renegade troupe kidnapped her daughter and changed the fate of a once peaceful world.\r\n As young Zidane Tribal and his party interrupted a renowned play and kidnapped Princess Garnet Til Alexandros, things began to fall apart. The queen fired cannons and decimated her kingdom in an attempt to prevent the terrorist organization, but her attacks failed and the troupe escaped with their lives intact.\r\n Princess Garnet wished someone would take her away from her oppressing mother and life; the only world she knew was that of Alexandria and its large metropolitan areas. Zidane Tribal and his troupe had come at the perfect time. An innocent black mage known as Vivi Orunitia and a Pluto Knight named Adelbert Steiner, who was sworn to protect the princess at all costs, were also part of the crusade.\r\n Although Adelbert Steiner had objections, the characters formed a pact to overthrow Queen Brahne and prevent her harmful attack in the surrounding areas of Alexandria. After the princess was abducted, Brahne hired assailants to create destructive black mage warriors. With a few of her knights and the mages, the queen unleashed a series of unmitigated attacks on neighboring towns -- she would do anything to recapture Princess Garnet.\r\n But what are the queen's true intentions?"
+    },
+    {
+     "langue": "fr",
+     "text": "Gr\u00e2ce \u00e0 sa main mise sur un armement magique extr\u00eamement puissant, la reine Branet d'Alexandrie terrorise les royaumes voisins. Sa fille, la princesse Grenat, d\u00e9cide de s'enfuir du ch\u00e2teau et devient l'arme d'un groupe de bandits au grand c\u0153ur. Leur leader, un voleur talentueux r\u00e9pondant au nom de Djidane, se refuse \u00e0 accepter les agissements de Branet et d\u00e9cide d'y mettre un terme.\r\nIl ne faut h\u00e9las que peu de temps \u00e0 notre groupe d'aventuriers pour d\u00e9couvrir que les menaces de la Reine cachent en r\u00e9alit\u00e9 un complot bien plus sinistre.\r\nLe salut de l'humanit\u00e9 \u00e9tant en jeu, Djidane et ses amis doivent agir avant que la Reine et ses alli\u00e9s n'ex\u00e9cutent leur plan diabolique.\r\n\r\n* Jouez avec huit personnages inoubliables poss\u00e9dant chacun diff\u00e9rentes armes, magies et comp\u00e9tences.\r\n* Les superbes environnements pr\u00e9-rendus vous plongeront dans un monde o\u00f9 le mot &quot;magie&quot; prend soudain tout son sens !\r\n* Environ une heure de s\u00e9quences cin\u00e9matiques \u00e0 couper le souffle."
+    },
+    {
+     "langue": "de",
+     "text": "Zidane, ein Mitglied einer R\u00e4uberbande, muss an einem sch\u00f6nen Abend die Prinzessin entf\u00fchren. Dummerweise schnappt ihr euch auch noch ihren Bodyguard mit. Weniger sauer als froh schlie\u00dft sich die Prinzessin der Truppe an, die diese letztendlich vor ihrer eigenen Mutter retten muss. Auf ihrer toll inszenierten Reise quer durch die mittelalterliche Welt erlebt ihr m\u00e4rchenhafte Abenteuer und m\u00fcsst am Ende nat\u00fcrlich die Welt retten. Auch in diesem Teil steht sehr viel mit Liebe auf dem Spiel."
+    },
+    {
+     "langue": "es",
+     "text": "La reina Brahne de Alexandria ha empezado a utilizar armas m\u00e1gicas muy avanzadas para aterrorizar los reinos vecinos. Su hija, la princesa Garnet, se escapa del castillo y hace amistad con un grupo de bandidos bondadosos liderados por un h\u00e1bil ladr\u00f3n, Yit\u00e1n, que intenta acabar con los perversos deseos de la Reina de dominar el mundo. Poco despu\u00e9s de embarcar en su aventura, descubren que las amenazas de la Reina no son m\u00e1s que una mera tapadera para encubrir un complot a\u00fan m\u00e1s siniestro. Por el bien de la humanidad, Yit\u00e1n y sus compa\u00f1eros deben poner fin al reinado de Brahne antes de que ella y las fuerzas del mal que le acompa\u00f1an perpetren su mort\u00edfero plan."
+    },
+    {
+     "langue": "it",
+     "text": "Corruzione: la radice di tutti i mali. La regina Brahne di Alessandria una volta fu presentata come una sovrana nobile e premurosa, che organizzava feste sontuose per mostrare apprezzamento per i suoi sostenitori. Di recente, \u00e8 stata coinvolta in accordi segreti con persone misteriose. Le cose sono peggiorate quando una troupe rinnegata ha rapito sua figlia e ha cambiato il destino di un mondo un tempo pacifico.\r\nQuando il giovane Zidane Tribal e il suo gruppo interruppero una famosa commedia e rapirono la principessa Garnet Til Alexandros, le cose iniziarono a cadere a pezzi. La regina ha sparato con i cannoni e ha decimato il suo regno nel tentativo di impedire l'organizzazione terroristica, ma i suoi attacchi fallirono e la troupe fugg\u00ec con le loro vite intatte."
+    },
+    {
+     "langue": "pt",
+     "text": "Final Fantasy IX \u00e9 um RPG. Nona parte da s\u00e9rie, distingue-se dos seus predecessores por novos gr\u00e1ficos mais belos, cinem\u00e1tica de tirar o f\u00f4lego e um universo pitoresco. Navegue pelo vasto mundo do t\u00edtulo para descobrir uma hist\u00f3ria rica em reviravoltas e magia."
+    }
+   ],
+   "classifications": [
+    {
+     "type": "ELSPA",
+     "text": "11"
+    },
+    {
+     "type": "USK",
+     "text": "0"
+    },
+    {
+     "type": "ESRB",
+     "text": "T"
+    },
+    {
+     "type": "JV",
+     "text": "+12 ans"
+    }
+   ],
+   "dates": [
+    {
+     "region": "us",
+     "text": "2000-11-15"
+    },
+    {
+     "region": "jp",
+     "text": "2000-07-07"
+    },
+    {
+     "region": "eu",
+     "text": "2001-02-16"
+    }
+   ],
+   "genres": [
+    {
+     "id": "8",
+     "nomcourt": "0300",
+     "principale": "1",
+     "parentid": "0",
+     "noms": [
+      {
+       "langue": "en",
+       "text": "Role Playing Game"
+      },
+      {
+       "langue": "fr",
+       "text": "Jeu de r\u00f4les"
+      },
+      {
+       "langue": "de",
+       "text": "Rollenspiele"
+      },
+      {
+       "langue": "es",
+       "text": "Juego de Rol"
+      },
+      {
+       "langue": "it",
+       "text": "Gioco di Ruolo"
+      },
+      {
+       "langue": "pt",
+       "text": "Jogos de RPG"
+      }
+     ]
+    }
+   ],
+   "modes": [
+    {
+     "id": "4",
+     "nomcourt": "",
+     "principale": "1",
+     "parentid": "0",
+     "noms": [
+      {
+       "langue": "en",
+       "text": "Single-player"
+      },
+      {
+       "langue": "fr",
+       "text": "Jouable en solo"
+      },
+      {
+       "langue": "de",
+       "text": "Einzelspieler"
+      },
+      {
+       "langue": "es",
+       "text": "Jugador individual"
+      },
+      {
+       "langue": "it",
+       "text": "Giocatore singolo"
+      },
+      {
+       "langue": "pt",
+       "text": "Jogador individual"
+      }
+     ]
+    }
+   ],
+   "familles": [
+    {
+     "id": "3200",
+     "nomcourt": "",
+     "principale": "0",
+     "parentid": "0",
+     "noms": [
+      {
+       "langue": "fr",
+       "text": "Final Fantasy"
+      }
+     ]
+    }
+   ],
+   "numeros": [
+    {
+     "id": "20482",
+     "nomcourt": "",
+     "principale": "0",
+     "parentid": "0",
+     "noms": [
+      {
+       "langue": "fr",
+       "text": "9"
+      }
+     ]
+    }
+   ],
+   "themes": [
+    {
+     "id": "187",
+     "nomcourt": "",
+     "principale": "1",
+     "parentid": "0",
+     "noms": [
+      {
+       "langue": "fr",
+       "text": "Moyen-Age"
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "nomcourt": "",
+     "principale": "1",
+     "parentid": "0",
+     "noms": [
+      {
+       "langue": "fr",
+       "text": "Heroic Fantasy"
+      }
+     ]
+    }
+   ],
+   "medias": [
+    {
+     "type": "sstitle",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=sstitle(wor)",
+     "region": "wor",
+     "crc": "c73dca87",
+     "md5": "f2b3fadf413239b3ecb3c4aaa66858ce",
+     "sha1": "9e1d0712b35e906bc3d68d42c5047db1c0e42cb0",
+     "size": "49668",
+     "format": "png"
+    },
+    {
+     "type": "ss",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=ss(jp)",
+     "region": "jp",
+     "crc": "84e91526",
+     "md5": "5973a99b573db24df0516769d5580918",
+     "sha1": "e7e7a6d7ae8fae9b98d2ba0f96d496c964b8d79d",
+     "size": "100267",
+     "format": "png"
+    },
+    {
+     "type": "ss",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=ss(wor)",
+     "region": "wor",
+     "crc": "28cbe971",
+     "md5": "298b215157d7868950755fd386920570",
+     "sha1": "d6deafbd760018ff61c99047565164c14f8a16ec",
+     "size": "96451",
+     "format": "png"
+    },
+    {
+     "type": "fanart",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=fanart",
+     "crc": "b83bf53b",
+     "md5": "dc788d7597eb11a6d222fcef9de58d2a",
+     "sha1": "b9fa3b6bac7db482d4292a76599e0599a411a51d",
+     "size": "578587",
+     "format": "jpg"
+    },
+    {
+     "type": "video-normalized",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaVideoJeu.php?systemeid=57&jeuid=19256&media=video-normalized",
+     "crc": "322b9722",
+     "md5": "c941f0b8288c4096fa45d7952d5a44b9",
+     "sha1": "ce2c9a557aa55413effed196bd18347d5dd0c862",
+     "size": "1119307",
+     "format": "mp4"
+    },
+    {
+     "type": "wheel",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=wheel(wor)",
+     "region": "wor",
+     "crc": "3d5f83a3",
+     "md5": "3863c6f5c0c7836bb91153d73badde81",
+     "sha1": "bd826b83e599d0379d7c7498eea4973b1504299f",
+     "size": "56579",
+     "format": "png"
+    },
+    {
+     "type": "wheel",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=wheel(wor)",
+     "region": "de",
+     "crc": "3d5f83a3",
+     "md5": "3863c6f5c0c7836bb91153d73badde81",
+     "sha1": "bd826b83e599d0379d7c7498eea4973b1504299f",
+     "size": "56579",
+     "format": "png"
+    },
+    {
+     "type": "wheel",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=wheel(wor)",
+     "region": "eu",
+     "crc": "3d5f83a3",
+     "md5": "3863c6f5c0c7836bb91153d73badde81",
+     "sha1": "bd826b83e599d0379d7c7498eea4973b1504299f",
+     "size": "56579",
+     "format": "png"
+    },
+    {
+     "type": "wheel",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=wheel(wor)",
+     "region": "fr",
+     "crc": "3d5f83a3",
+     "md5": "3863c6f5c0c7836bb91153d73badde81",
+     "sha1": "bd826b83e599d0379d7c7498eea4973b1504299f",
+     "size": "56579",
+     "format": "png"
+    },
+    {
+     "type": "wheel",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=wheel(wor)",
+     "region": "sp",
+     "crc": "3d5f83a3",
+     "md5": "3863c6f5c0c7836bb91153d73badde81",
+     "sha1": "bd826b83e599d0379d7c7498eea4973b1504299f",
+     "size": "56579",
+     "format": "png"
+    },
+    {
+     "type": "wheel",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=wheel(wor)",
+     "region": "us",
+     "crc": "3d5f83a3",
+     "md5": "3863c6f5c0c7836bb91153d73badde81",
+     "sha1": "bd826b83e599d0379d7c7498eea4973b1504299f",
+     "size": "56579",
+     "format": "png"
+    },
+    {
+     "type": "wheel-hd",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=wheel-hd(jp)",
+     "region": "jp",
+     "crc": "a3dea565",
+     "md5": "80406e8564547344549196bd48e49993",
+     "sha1": "05490a1b86a113528a6a32b4e6b5f5cf09aba3d4",
+     "size": "77955",
+     "format": "png"
+    },
+    {
+     "type": "screenmarquee",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=screenmarquee(wor)",
+     "region": "wor",
+     "crc": "a521925f",
+     "md5": "93cafc1aee42acce12e6baa9c995b353",
+     "sha1": "8342ee5750697963df82e1b70f08deff342771f4",
+     "size": "563414",
+     "format": "png"
+    },
+    {
+     "type": "box-2D",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=box-2D(asi)",
+     "region": "asi",
+     "crc": "c3fc0818",
+     "md5": "3c57ebb2971ee32c02b8d86659e22e26",
+     "sha1": "2c8f6f7029894e36e2b43b1921934b575efa6938",
+     "size": "156404",
+     "format": "png"
+    },
+    {
+     "type": "box-2D",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=box-2D(de)",
+     "region": "de",
+     "crc": "34ccc24b",
+     "md5": "156867e423afe7ece4a864c4852d2c1f",
+     "sha1": "0311f08783098a55aa963ccfa900045aa58a76fd",
+     "size": "374430",
+     "format": "png"
+    },
+    {
+     "type": "box-2D",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=box-2D(de)",
+     "region": "de",
+     "crc": "34ccc24b",
+     "md5": "156867e423afe7ece4a864c4852d2c1f",
+     "sha1": "0311f08783098a55aa963ccfa900045aa58a76fd",
+     "size": "374430",
+     "format": "png"
+    },
+    {
+     "type": "box-2D",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=box-2D(eu)",
+     "region": "eu",
+     "crc": "c4dadd07",
+     "md5": "4b40dadfe270a1d180862bcae84eb3a9",
+     "sha1": "ee743ff15b03f32d0ba2eb2e2d5564210d34a179",
+     "size": "375819",
+     "format": "png"
+    },
+    {
+     "type": "box-2D",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=box-2D(fr)",
+     "region": "fr",
+     "crc": "5a2d2799",
+     "md5": "717dd4babe03457d73ff08ecf3eac1d8",
+     "sha1": "6f21b4d02b2ce2fc81ac990743cb78b2d61a5412",
+     "size": "380083",
+     "format": "png"
+    },
+    {
+     "type": "box-2D",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=box-2D(it)",
+     "region": "it",
+     "crc": "6ad147a8",
+     "md5": "fb020be590557fb2d16809045b7078c0",
+     "sha1": "061a785207f05b048713275f1bf58973242f82a8",
+     "size": "259192",
+     "format": "png"
+    },
+    {
+     "type": "box-2D",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=box-2D(sp)",
+     "region": "sp",
+     "crc": "eb2a8b44",
+     "md5": "49e69751841e37f58cb209f7b2dac235",
+     "sha1": "bb36f8c26181d634d5fe0732d750730561709044",
+     "size": "447926",
+     "format": "png"
+    },
+    {
+     "type": "box-2D",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=box-2D(us)",
+     "region": "us",
+     "crc": "ed72fd2a",
+     "md5": "cf10156d2e5138167c7c970652eeecc6",
+     "sha1": "fe6b7bf3f51d8d7e4dd93559f2d9eb376fb220a8",
+     "size": "934900",
+     "format": "png"
+    },
+    {
+     "type": "box-3D",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=box-3D(asi)",
+     "region": "asi",
+     "crc": "14269c78",
+     "md5": "c8c145e3da35a96f979b5ed08001fa66",
+     "sha1": "cbe54294435ae18de225ff8f64ab50931e206302",
+     "size": "265993",
+     "format": "png"
+    },
+    {
+     "type": "box-3D",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=box-3D(asi)",
+     "region": "jp",
+     "crc": "14269c78",
+     "md5": "c8c145e3da35a96f979b5ed08001fa66",
+     "sha1": "cbe54294435ae18de225ff8f64ab50931e206302",
+     "size": "265993",
+     "format": "png"
+    },
+    {
+     "type": "box-3D",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=box-3D(de)",
+     "region": "de",
+     "crc": "3ec06cc1",
+     "md5": "8d42def9b945f5dc4bdd90050be6f130",
+     "sha1": "00dcd4f1d93ece46c1f8effc3e0c3c0cfbc8590b",
+     "size": "284523",
+     "format": "png"
+    },
+    {
+     "type": "box-3D",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=box-3D(eu)",
+     "region": "eu",
+     "crc": "0f281426",
+     "md5": "b03a7e2b601d5b8e1ef642475841dc58",
+     "sha1": "6ec53845fc7ac11a42c593d6ab5b0b28ddd09c04",
+     "size": "308340",
+     "format": "png"
+    },
+    {
+     "type": "box-3D",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=box-3D(eu)",
+     "region": "sp",
+     "crc": "0f281426",
+     "md5": "b03a7e2b601d5b8e1ef642475841dc58",
+     "sha1": "6ec53845fc7ac11a42c593d6ab5b0b28ddd09c04",
+     "size": "308340",
+     "format": "png"
+    },
+    {
+     "type": "box-3D",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=box-3D(fr)",
+     "region": "fr",
+     "crc": "d584e9df",
+     "md5": "424667b52d33a775d1af12073c762334",
+     "sha1": "aff297ee31fde174833ed7d772e252cf75109662",
+     "size": "274028",
+     "format": "png"
+    },
+    {
+     "type": "box-3D",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=box-3D(it)",
+     "region": "it",
+     "crc": "a229dd64",
+     "md5": "2bc81d53bffe3437ba7b2f610b2d292f",
+     "sha1": "930a39337c86f7c71528c2d94225d5380c438566",
+     "size": "249119",
+     "format": "png"
+    },
+    {
+     "type": "box-3D",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=box-3D(sp)",
+     "region": "sp",
+     "crc": "fac134be",
+     "md5": "01b7663bc46c016f96613bfa792844f7",
+     "sha1": "9de4747fe6c9b4b41f6e1e872a939d13bf493dda",
+     "size": "294114",
+     "format": "png"
+    },
+    {
+     "type": "box-3D",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaJeu.php?systemeid=57&jeuid=19256&media=box-3D(us)",
+     "region": "us",
+     "crc": "d689c510",
+     "md5": "fa09463f96132d81e3c86a422a41ecfc",
+     "sha1": "2c328850f9e4a0c5af964715a692dc19cfc2a4f9",
+     "size": "383745",
+     "format": "png"
+    },
+    {
+     "type": "manuel",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaManuelJeu.php?systemeid=57&jeuid=19256&media=manuel(eu)",
+     "region": "eu",
+     "crc": "b21b7111",
+     "md5": "7e5b934fc590b80188bfe9c01cf4d1b9",
+     "sha1": "e7b723ee362e0f05191d467cbd23ee6a4664777e",
+     "size": "4505750",
+     "format": "pdf"
+    },
+    {
+     "type": "manuel",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaManuelJeu.php?systemeid=57&jeuid=19256&media=manuel(fr)",
+     "region": "fr",
+     "crc": "2cc4ce5c",
+     "md5": "fac85ff99ebb6bf6e7b30cc3fcd4b776",
+     "sha1": "a12e0326d969425e13f4d2342df51e67a6903aab",
+     "size": "2635446",
+     "format": "pdf"
+    },
+    {
+     "type": "manuel",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaManuelJeu.php?systemeid=57&jeuid=19256&media=manuel(fr)",
+     "region": "fr",
+     "crc": "2cc4ce5c",
+     "md5": "fac85ff99ebb6bf6e7b30cc3fcd4b776",
+     "sha1": "a12e0326d969425e13f4d2342df51e67a6903aab",
+     "size": "2635446",
+     "format": "pdf"
+    },
+    {
+     "type": "manuel",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaManuelJeu.php?systemeid=57&jeuid=19256&media=manuel(jp)",
+     "region": "jp",
+     "crc": "56ef3fdc",
+     "md5": "16c97471ef8ad4c4d7762b336a7ba5c8",
+     "sha1": "7c668bd5d6752a5c92a557803802c6e34cd9e00f",
+     "size": "2225339",
+     "format": "pdf"
+    },
+    {
+     "type": "manuel",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaManuelJeu.php?systemeid=57&jeuid=19256&media=manuel(sp)",
+     "region": "sp",
+     "crc": "76f893c7",
+     "md5": "63c262ea16d2026946c13fe7409b7168",
+     "sha1": "a0aac46d23f899d8cd8bb432b86e56444ced7f53",
+     "size": "2874047",
+     "format": "pdf"
+    },
+    {
+     "type": "manuel",
+     "parent": "jeu",
+     "url": "https://neoclone.screenscraper.fr/api2/mediaManuelJeu.php?systemeid=57&jeuid=19256&media=manuel(us)",
+     "region": "us",
+     "crc": "48f47a22",
+     "md5": "ab73fd6185188607d1b6e1413c4231af",
+     "sha1": "d6bb655c97665549efe38cd5d081f1fcf90d45aa",
+     "size": "2632517",
+     "format": "pdf"
+    }
+   ]
+  }
+ }
+}

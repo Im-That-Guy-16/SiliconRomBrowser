@@ -1,0 +1,2433 @@
+[
+ {
+  "id": 305006,
+  "alternative_names": [
+   {
+    "id": 153128,
+    "name": "Civ7"
+   },
+   {
+    "id": 156904,
+    "name": "Sid Meier's Civilization 7"
+   },
+   {
+    "id": 268455,
+    "name": "Civ 7"
+   }
+  ],
+  "artworks": [
+   {
+    "id": 144449,
+    "image_id": "ar33gh"
+   }
+  ],
+  "cover": {
+   "id": 406514,
+   "image_id": "co8po2"
+  },
+  "first_release_date": 1739232000,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   },
+   {
+    "id": 16,
+    "name": "Turn-based strategy (TBS)"
+   },
+   {
+    "id": 24,
+    "name": "Tactical"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 282749,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   },
+   {
+    "id": 282750,
+    "company": {
+     "id": 377,
+     "name": "Firaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   }
+  ],
+  "name": "Sid Meier's Civilization VII",
+  "platforms": [
+   {
+    "id": 169,
+    "name": "Xbox Series X|S"
+   },
+   {
+    "id": 48,
+    "name": "PlayStation 4"
+   },
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 508,
+    "name": "Nintendo Switch 2"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 167,
+    "name": "PlayStation 5"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   },
+   {
+    "id": 49,
+    "name": "Xbox One"
+   },
+   {
+    "id": 130,
+    "name": "Nintendo Switch"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1385248,
+    "image_id": "sctov4"
+   },
+   {
+    "id": 1385244,
+    "image_id": "sctov0"
+   },
+   {
+    "id": 1385245,
+    "image_id": "sctov1"
+   },
+   {
+    "id": 1385246,
+    "image_id": "sctov2"
+   },
+   {
+    "id": 1385247,
+    "image_id": "sctov3"
+   }
+  ],
+  "summary": "Rule as one of many legendary leaders from throughout history. Establish your civilization, construct cities and architectural wonders to expand your territory, conquer or cooperate with rival civilizations in pursuit of prosperity, and explore the far reaches of the unknown world. Will you build an empire that stands the test of time?",
+  "total_rating": 71.57635115605237,
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii",
+  "videos": [
+   {
+    "id": 115509,
+    "video_id": "pygcgE3a_uY"
+   },
+   {
+    "id": 123381,
+    "video_id": "kK_JrrP9m2U"
+   },
+   {
+    "id": 123674,
+    "video_id": "Qw6H7r8S_Wk"
+   },
+   {
+    "id": 123680,
+    "video_id": "6TUU6JL7OTU"
+   },
+   {
+    "id": 123681,
+    "video_id": "-gfWzz1WEjw"
+   },
+   {
+    "id": 124419,
+    "video_id": "46yANM1as0s"
+   },
+   {
+    "id": 140763,
+    "video_id": "MGOdJMNN2b0"
+   },
+   {
+    "id": 134626,
+    "video_id": "I5IFbAmsGGQ"
+   },
+   {
+    "id": 135495,
+    "video_id": "gV0waX2uPLg"
+   },
+   {
+    "id": 145065,
+    "video_id": "EnLuyGdt940"
+   }
+  ],
+  "game_type": 0
+ },
+ {
+  "id": 371027,
+  "cover": {
+   "id": 494388,
+   "image_id": "coalh0"
+  },
+  "first_release_date": 1759190400,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 350482,
+    "company": {
+     "id": 377,
+     "name": "Firaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   },
+   {
+    "id": 350483,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Silla Pack",
+  "platforms": [
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1654934,
+    "image_id": "sczgye"
+   }
+  ],
+  "summary": "Add the Silla civilization to your collection for the Antiquity Age in Sid Meier's Civilization VII!\n\nThe three kingdoms of ancient Korea \u2013 Silla among them \u2013 vied for dominance of the Korean peninsula for centuries. The states would sometimes ally with one another, as well as with Japan and China, to stay in power, but Silla finally unified the peninsula in the seventh century CE. An era of architectural brilliance followed, and it was three hundred years before the Goryeo kingdom could issue a successful challenge to Silla's supremacy.\n\nAttributes: Economic, Diplomatic\n\nUnique Ability - Maripgan: When you form an Alliance, both leaders receive a free Trade Route from the other's Capital, though these routes do not award Gold.\n\nUnique Civilian Unit: Sangdaedeung (Unique Merchant Unit)\n\nUnique Military Unit: Hwarang (Unique Ranged Unit)\n\nAssociated Wonder: Emile Bell",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-silla-pack",
+  "videos": [
+   {
+    "id": 163999,
+    "video_id": "4UzirqGrvYg"
+   }
+  ],
+  "game_type": 1
+ },
+ {
+  "id": 360532,
+  "artworks": [
+   {
+    "id": 193710,
+    "image_id": "ar45gu"
+   }
+  ],
+  "cover": {
+   "id": 478876,
+   "image_id": "coa9i4"
+  },
+  "first_release_date": 1742860800,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   },
+   {
+    "id": 16,
+    "name": "Turn-based strategy (TBS)"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 336267,
+    "company": {
+     "id": 26574,
+     "name": "Fireaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   },
+   {
+    "id": 336268,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Nepal Pack",
+  "platforms": [
+   {
+    "id": 169,
+    "name": "Xbox Series X|S"
+   },
+   {
+    "id": 48,
+    "name": "PlayStation 4"
+   },
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 167,
+    "name": "PlayStation 5"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   },
+   {
+    "id": 49,
+    "name": "Xbox One"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1609058,
+    "image_id": "scyhk2"
+   }
+  ],
+  "summary": "Add the Nepal civilization to your collection in Sid Meier's Civilization VII!",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-nepal-pack",
+  "videos": [
+   {
+    "id": 158749,
+    "video_id": "I0wRR0WLTcg"
+   }
+  ],
+  "game_type": 1
+ },
+ {
+  "id": 409948,
+  "artworks": [
+   {
+    "id": 295390,
+    "image_id": "ar6bxa"
+   }
+  ],
+  "cover": {
+   "id": 587113,
+   "image_id": "cocl0p"
+  },
+  "first_release_date": 1785196800,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   },
+   {
+    "id": 16,
+    "name": "Turn-based strategy (TBS)"
+   },
+   {
+    "id": 24,
+    "name": "Tactical"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 404609,
+    "company": {
+     "id": 377,
+     "name": "Firaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   },
+   {
+    "id": 404610,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Joseon Pack",
+  "platforms": [
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   },
+   {
+    "id": 130,
+    "name": "Nintendo Switch"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1887672,
+    "image_id": "sc14gjc"
+   },
+   {
+    "id": 1887669,
+    "image_id": "sc14gj9"
+   },
+   {
+    "id": 1887670,
+    "image_id": "sc14gja"
+   },
+   {
+    "id": 1887671,
+    "image_id": "sc14gjb"
+   },
+   {
+    "id": 1887673,
+    "image_id": "sc14gjd"
+   }
+  ],
+  "summary": "The Joseon civilization is now available in Sid Meier's Civilization VII as part of the Brush and Blade Collection DLC!",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-joseon-pack",
+  "videos": [
+   {
+    "id": 191561,
+    "video_id": "MJkLyiTVJUo"
+   }
+  ],
+  "game_type": 1
+ },
+ {
+  "id": 376177,
+  "cover": {
+   "id": 503770,
+   "image_id": "coaspm"
+  },
+  "first_release_date": 1762214400,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 357109,
+    "company": {
+     "id": 377,
+     "name": "Firaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   },
+   {
+    "id": 357110,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Tonga Pack",
+  "platforms": [
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1688389,
+    "image_id": "sc106rp"
+   }
+  ],
+  "summary": "Add the Tonga civilization to your collection for the Antiquity Age in Sid Meier's Civilization VII!",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-tonga-pack",
+  "game_type": 1
+ },
+ {
+  "id": 371025,
+  "cover": {
+   "id": 494391,
+   "image_id": "coalh3"
+  },
+  "first_release_date": 1759190400,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 350486,
+    "company": {
+     "id": 26574,
+     "name": "Fireaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   },
+   {
+    "id": 350487,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Qajar Pack",
+  "platforms": [
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1654932,
+    "image_id": "sczgyc"
+   }
+  ],
+  "summary": "Add the Qajar civilization to your collection for the Modern Age in Sid Meier's Civilization VII!",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-qajar-pack",
+  "videos": [
+   {
+    "id": 164001,
+    "video_id": "Ib0T2XzhuOY"
+   }
+  ],
+  "game_type": 1
+ },
+ {
+  "id": 385294,
+  "cover": {
+   "id": 526167,
+   "image_id": "cob9zr"
+  },
+  "first_release_date": 1770249600,
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   },
+   {
+    "id": 16,
+    "name": "Turn-based strategy (TBS)"
+   },
+   {
+    "id": 24,
+    "name": "Tactical"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 366492,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": true,
+    "publisher": true
+   },
+   {
+    "id": 366491,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": true,
+    "publisher": true
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Arcade Edition",
+  "platforms": [
+   {
+    "id": 39,
+    "name": "iOS"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   }
+  ],
+  "summary": "Sid Meier\u2019s Civilization VII: Apple Arcade is a turn-based strategy game adapted for Apple Arcade on Mac, iPhone, and iPad. Players manage an empire across multiple historical Ages, selecting different civilizations over time while leading a historical figure. Core systems include city-building, technological development, exploration, diplomacy, warfare, and wonder construction.\n\nThis version supports touch controls on mobile devices as well as mouse and controller input on macOS, iOS, and iPadOS. Multiplayer is not supported at launch, and the Apple Arcade release does not include downloadable content available on other platforms. Some post-launch updates may be delayed or omitted. Large and Huge map sizes are only available on devices with at least 8 GB of RAM.",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-arcade-edition",
+  "game_type": 11
+ },
+ {
+  "id": 315854,
+  "artworks": [
+   {
+    "id": 144948,
+    "image_id": "ar33uc"
+   }
+  ],
+  "cover": {
+   "id": 434007,
+   "image_id": "co9avr"
+  },
+  "first_release_date": 1738800000,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 304396,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   },
+   {
+    "id": 304397,
+    "company": {
+     "id": 377,
+     "name": "Firaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Deluxe Edition",
+  "platforms": [
+   {
+    "id": 169,
+    "name": "Xbox Series X|S"
+   },
+   {
+    "id": 48,
+    "name": "PlayStation 4"
+   },
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 167,
+    "name": "PlayStation 5"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   },
+   {
+    "id": 49,
+    "name": "Xbox One"
+   },
+   {
+    "id": 130,
+    "name": "Nintendo Switch"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1452532,
+    "image_id": "scv4s4"
+   },
+   {
+    "id": 1452531,
+    "image_id": "scv4s3"
+   },
+   {
+    "id": 1452530,
+    "image_id": "scv4s2"
+   },
+   {
+    "id": 1452529,
+    "image_id": "scv4s1"
+   },
+   {
+    "id": 1452533,
+    "image_id": "scv4s5"
+   }
+  ],
+  "summary": "Sid Meier's Civilization VII: Deluxe Edition includes:\n\nFull base game\nEarly Access - play the game early on February 6, 2025\nTecumseh and Shawnee Pack\n\nCrossroads of the World Collection, which includes:\n2 new leaders (Ada Lovelace and Sim\u00f3n Bol\u00edvar)\n4 new civilizations (Carthage, Great Britain, Nepal, Bulgaria)\n4 new Natural Wonders, a special cosmetic bonus, and more to be announced.\n\nDeluxe Content Pack, which includes:\n2 leader personas (Xerxes, The Achaemenid and Friedrich, Baroque)\n4 profile customizations\n1 alternate scout skin",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-deluxe-edition",
+  "game_type": 3
+ },
+ {
+  "id": 409949,
+  "artworks": [
+   {
+    "id": 295391,
+    "image_id": "ar6bxb"
+   }
+  ],
+  "cover": {
+   "id": 587117,
+   "image_id": "cocl0t"
+  },
+  "first_release_date": 1785196800,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   },
+   {
+    "id": 16,
+    "name": "Turn-based strategy (TBS)"
+   },
+   {
+    "id": 24,
+    "name": "Tactical"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 404677,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   },
+   {
+    "id": 404678,
+    "company": {
+     "id": 377,
+     "name": "Firaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Goryeo Pack",
+  "platforms": [
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   },
+   {
+    "id": 130,
+    "name": "Nintendo Switch"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1887661,
+    "image_id": "sc14gj1"
+   },
+   {
+    "id": 1887659,
+    "image_id": "sc14giz"
+   },
+   {
+    "id": 1887663,
+    "image_id": "sc14gj3"
+   },
+   {
+    "id": 1887664,
+    "image_id": "sc14gj4"
+   },
+   {
+    "id": 1887666,
+    "image_id": "sc14gj6"
+   }
+  ],
+  "summary": "The Goryeo civilization is now available in Sid Meier's Civilization VII as part of the Brush and Blade Collection DLC!",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-goryeo-pack",
+  "videos": [
+   {
+    "id": 191560,
+    "video_id": "q2uzh4Tc7jk"
+   }
+  ],
+  "game_type": 1
+ },
+ {
+  "id": 409947,
+  "artworks": [
+   {
+    "id": 295392,
+    "image_id": "ar6bxc"
+   }
+  ],
+  "cover": {
+   "id": 587119,
+   "image_id": "cocl0v"
+  },
+  "first_release_date": 1785196800,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   },
+   {
+    "id": 16,
+    "name": "Turn-based strategy (TBS)"
+   },
+   {
+    "id": 24,
+    "name": "Tactical"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 404615,
+    "company": {
+     "id": 377,
+     "name": "Firaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   },
+   {
+    "id": 404616,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Yi Sun-sin Pack",
+  "platforms": [
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   },
+   {
+    "id": 130,
+    "name": "Nintendo Switch"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1887745,
+    "image_id": "sc14gld"
+   }
+  ],
+  "summary": "The leader Yi Sun-sin is now available in Sid Meier's Civilization VII as part of the Brush and Blade Collection DLC!",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-yi-sun-sin-pack",
+  "videos": [
+   {
+    "id": 191559,
+    "video_id": "CvRnnLj26es"
+   }
+  ],
+  "game_type": 1
+ },
+ {
+  "id": 360533,
+  "cover": {
+   "id": 478886,
+   "image_id": "coa9ie"
+  },
+  "first_release_date": 1753142400,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   },
+   {
+    "id": 16,
+    "name": "Turn-based strategy (TBS)"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 336281,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   },
+   {
+    "id": 336280,
+    "company": {
+     "id": 377,
+     "name": "Firaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Assyria Pack",
+  "platforms": [
+   {
+    "id": 48,
+    "name": "PlayStation 4"
+   },
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 167,
+    "name": "PlayStation 5"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1609063,
+    "image_id": "scyhk7"
+   }
+  ],
+  "summary": "Add the Assyria civilization to your collection for the Antiquity Age in Sid Meier's Civilization VII!",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-assyria-pack",
+  "videos": [
+   {
+    "id": 158748,
+    "video_id": "8fU6CqbhnzA"
+   }
+  ],
+  "game_type": 1
+ },
+ {
+  "id": 360531,
+  "artworks": [
+   {
+    "id": 193706,
+    "image_id": "ar45gq"
+   }
+  ],
+  "cover": {
+   "id": 478875,
+   "image_id": "coa9i3"
+  },
+  "first_release_date": 1741046400,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   },
+   {
+    "id": 16,
+    "name": "Turn-based strategy (TBS)"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 336265,
+    "company": {
+     "id": 26574,
+     "name": "Fireaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   },
+   {
+    "id": 336266,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Carthage Pack",
+  "platforms": [
+   {
+    "id": 169,
+    "name": "Xbox Series X|S"
+   },
+   {
+    "id": 48,
+    "name": "PlayStation 4"
+   },
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 167,
+    "name": "PlayStation 5"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   },
+   {
+    "id": 49,
+    "name": "Xbox One"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1609061,
+    "image_id": "scyhk5"
+   }
+  ],
+  "summary": "Add the Carthage civilization for The Antiquity Age to your collection in Sid Meier's Civilization VII!",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-carthage-pack",
+  "videos": [
+   {
+    "id": 158750,
+    "video_id": "sd2N4ofepDI"
+   }
+  ],
+  "game_type": 1
+ },
+ {
+  "id": 376794,
+  "artworks": [
+   {
+    "id": 217300,
+    "image_id": "ar4no4"
+   }
+  ],
+  "cover": {
+   "id": 587363,
+   "image_id": "cocl7n"
+  },
+  "first_release_date": 1765238400,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   },
+   {
+    "id": 16,
+    "name": "Turn-based strategy (TBS)"
+   },
+   {
+    "id": 24,
+    "name": "Tactical"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 404769,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   },
+   {
+    "id": 404770,
+    "company": {
+     "id": 377,
+     "name": "Firaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Iceland Pack",
+  "platforms": [
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   },
+   {
+    "id": 130,
+    "name": "Nintendo Switch"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1715282,
+    "image_id": "sc10riq"
+   }
+  ],
+  "summary": "The Iceland civilization for the Exploration Age is now available in Sid Meier's Civilization VII!",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-iceland-pack",
+  "videos": [
+   {
+    "id": 191567,
+    "video_id": "8TIQ67IMg6Y"
+   }
+  ],
+  "game_type": 1
+ },
+ {
+  "id": 360534,
+  "artworks": [
+   {
+    "id": 186447,
+    "image_id": "ar3zv3"
+   }
+  ],
+  "cover": {
+   "id": 478891,
+   "image_id": "coa9ij"
+  },
+  "first_release_date": 1753142400,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 336283,
+    "company": {
+     "id": 26574,
+     "name": "Fireaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   },
+   {
+    "id": 336284,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Dai Viet Pack",
+  "platforms": [
+   {
+    "id": 169,
+    "name": "Xbox Series X|S"
+   },
+   {
+    "id": 48,
+    "name": "PlayStation 4"
+   },
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 167,
+    "name": "PlayStation 5"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1609062,
+    "image_id": "scyhk6"
+   }
+  ],
+  "summary": "Add the Dai Viet civilization to your collection for the Exploration Age in Sid Meier's Civilization VII!",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-dai-viet-pack",
+  "videos": [
+   {
+    "id": 158744,
+    "video_id": "SBc0ltOEo2U"
+   }
+  ],
+  "game_type": 1
+ },
+ {
+  "id": 360528,
+  "artworks": [
+   {
+    "id": 193707,
+    "image_id": "ar45gr"
+   }
+  ],
+  "cover": {
+   "id": 478884,
+   "image_id": "coa9ic"
+  },
+  "first_release_date": 1742860800,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   },
+   {
+    "id": 16,
+    "name": "Turn-based strategy (TBS)"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 336276,
+    "company": {
+     "id": 26574,
+     "name": "Fireaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   },
+   {
+    "id": 336277,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Bulgaria Pack",
+  "platforms": [
+   {
+    "id": 169,
+    "name": "Xbox Series X|S"
+   },
+   {
+    "id": 48,
+    "name": "PlayStation 4"
+   },
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 167,
+    "name": "PlayStation 5"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   },
+   {
+    "id": 49,
+    "name": "Xbox One"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1609057,
+    "image_id": "scyhk1"
+   }
+  ],
+  "summary": "Add the Bulgaria civilization to your collection for The Exploration Age in Sid Meier's Civilization VII!",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-bulgaria-pack",
+  "videos": [
+   {
+    "id": 158754,
+    "video_id": "XrXm2NNdCEg"
+   }
+  ],
+  "game_type": 1
+ },
+ {
+  "id": 376795,
+  "artworks": [
+   {
+    "id": 217301,
+    "image_id": "ar4no5"
+   }
+  ],
+  "cover": {
+   "id": 587361,
+   "image_id": "cocl7l"
+  },
+  "first_release_date": 1765238400,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   },
+   {
+    "id": 16,
+    "name": "Turn-based strategy (TBS)"
+   },
+   {
+    "id": 24,
+    "name": "Tactical"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 404767,
+    "company": {
+     "id": 377,
+     "name": "Firaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   },
+   {
+    "id": 404768,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Ottomans Pack",
+  "platforms": [
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   },
+   {
+    "id": 130,
+    "name": "Nintendo Switch"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1715284,
+    "image_id": "sc10ris"
+   }
+  ],
+  "summary": "The Ottomans civilization for the Modern Age is now available in Sid Meier's Civilization VII!",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-ottomans-pack",
+  "videos": [
+   {
+    "id": 191563,
+    "video_id": "O2QF6-otI9A"
+   }
+  ],
+  "game_type": 1
+ },
+ {
+  "id": 315853,
+  "artworks": [
+   {
+    "id": 144947,
+    "image_id": "ar33ub"
+   }
+  ],
+  "cover": {
+   "id": 434004,
+   "image_id": "co9avo"
+  },
+  "first_release_date": 1738800000,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 304392,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   },
+   {
+    "id": 304393,
+    "company": {
+     "id": 377,
+     "name": "Firaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Founders Edition",
+  "platforms": [
+   {
+    "id": 169,
+    "name": "Xbox Series X|S"
+   },
+   {
+    "id": 48,
+    "name": "PlayStation 4"
+   },
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 167,
+    "name": "PlayStation 5"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   },
+   {
+    "id": 49,
+    "name": "Xbox One"
+   },
+   {
+    "id": 130,
+    "name": "Nintendo Switch"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1452523,
+    "image_id": "scv4rv"
+   },
+   {
+    "id": 1452521,
+    "image_id": "scv4rt"
+   },
+   {
+    "id": 1452522,
+    "image_id": "scv4ru"
+   },
+   {
+    "id": 1452524,
+    "image_id": "scv4rw"
+   }
+  ],
+  "summary": "Founders Edition includes:\n\u2022 Full base game\n\u2022 Early Access - play the game up to 5 days early on February 6, 2025\n\u2022 Tecumseh and Shawnee Pack\n\nCrossroads of the World Collection, with post-launch content featuring 2 new leaders (Ada Lovelace and Sim\u00f3n Bol\u00edvar) , 4 new civilizations (Carthage, Great Britain, Nepal, Bulgaria), 4 new Natural Wonders, a special cosmetic bonus, and more to be announced.\n\nRight to Rule Collection, with post-launch content featuring 2 new leaders (Genghis Khan, Lakshmibai), 4 new civilizations (Assyria, Dai Viet, Qajar, Silla), 4 new Wonders, a special cosmetic bonus, and additional content to be announced\n\nDeluxe Content Pack, which includes:\n2 leader personas (Xerxes, The Achaemenid and Friedrich, Baroque), 4 profile customizations, 1 alternate scout skin\nFounders Content Pack, which includes:\n2 leader personas (Ashoka, World Conqueror and Himiko, High Shaman), 4 profile customizations, 1 fog of war tile set, 1 Founders palace skin",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-founders-edition",
+  "game_type": 3
+ },
+ {
+  "id": 360527,
+  "artworks": [
+   {
+    "id": 193705,
+    "image_id": "ar45gp"
+   }
+  ],
+  "cover": {
+   "id": 478869,
+   "image_id": "coa9hx"
+  },
+  "first_release_date": 1742860800,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   },
+   {
+    "id": 16,
+    "name": "Turn-based strategy (TBS)"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 336258,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   },
+   {
+    "id": 336257,
+    "company": {
+     "id": 377,
+     "name": "Firaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Sim\u00f3n Bol\u00edvar Pack",
+  "platforms": [
+   {
+    "id": 169,
+    "name": "Xbox Series X|S"
+   },
+   {
+    "id": 48,
+    "name": "PlayStation 4"
+   },
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 167,
+    "name": "PlayStation 5"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   },
+   {
+    "id": 49,
+    "name": "Xbox One"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1609056,
+    "image_id": "scyhk0"
+   }
+  ],
+  "summary": "Add the leader Sim\u00f3n Bol\u00edvar to your collection in Sid Meier's Civilization VII!",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-simon-bolivar-pack",
+  "videos": [
+   {
+    "id": 158747,
+    "video_id": "ci8EZIUBQzs"
+   }
+  ],
+  "game_type": 1
+ },
+ {
+  "id": 371026,
+  "cover": {
+   "id": 494389,
+   "image_id": "coalh1"
+  },
+  "first_release_date": 1759190400,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 350484,
+    "company": {
+     "id": 26574,
+     "name": "Fireaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   },
+   {
+    "id": 350485,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Lakshmibai Pack",
+  "platforms": [
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1654933,
+    "image_id": "sczgyd"
+   }
+  ],
+  "summary": "Add the leader Lakshmibai to your collection in Sid Meier's Civilization VII!\n\nThe Rani of Jhansi, the queen of a state that challenged the might of the British, Lakshmibai became an emblem of courage and resistance. Flouting norms, Lakshmibai picked up fencing and shooting at a young age, and when the British attempted to establish direct rule, Lakshmibai held Jhansi against repeated incursions. She remains a symbol of defiance today.\n\nAttributes: Diplomatic, Militaristic\n\nUnique Ability - Rani of Jhansi: Increased Influence towards initiating the City-State - Incorporate Action. Gain control of all the City-State's Units when performing the Incorporate Action. When one of your Land Military Units defeats an enemy Unit in Army Command Radius, gain Influence equal to a percentage of its Combat Strength.\n\nAgenda - Eternal Glory: Increase Relationship by a Medium Amount with the leader that has the lowest Influence per turn. Decrease Relationship by Medium Amount with the leader that has the highest Influence per turn.",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-lakshmibai-pack",
+  "videos": [
+   {
+    "id": 164000,
+    "video_id": "v8TvPRDAzA0"
+   }
+  ],
+  "game_type": 1
+ },
+ {
+  "id": 411598,
+  "cover": {
+   "id": 587123,
+   "image_id": "cocl0z"
+  },
+  "first_release_date": 1782172800,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 405264,
+    "company": {
+     "id": 377,
+     "name": "Firaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   },
+   {
+    "id": 405265,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Heian Japan Pack",
+  "platforms": [
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   }
+  ],
+  "summary": "The Heian Japan civilization is now available in Sid Meier's Civilization VII as part of the Brush and Blade Collection DLC!",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-heian-japan-pack",
+  "game_type": 1
+ },
+ {
+  "id": 360526,
+  "artworks": [
+   {
+    "id": 193703,
+    "image_id": "ar45gn"
+   }
+  ],
+  "cover": {
+   "id": 478882,
+   "image_id": "coa9ia"
+  },
+  "first_release_date": 1741046400,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   },
+   {
+    "id": 16,
+    "name": "Turn-based strategy (TBS)"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 336272,
+    "company": {
+     "id": 377,
+     "name": "Firaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   },
+   {
+    "id": 336273,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Ada Lovelace Pack",
+  "platforms": [
+   {
+    "id": 169,
+    "name": "Xbox Series X|S"
+   },
+   {
+    "id": 48,
+    "name": "PlayStation 4"
+   },
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 167,
+    "name": "PlayStation 5"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   },
+   {
+    "id": 49,
+    "name": "Xbox One"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1609055,
+    "image_id": "scyhjz"
+   }
+  ],
+  "summary": "Add the leader Ada Lovelace to your collection in Sid Meier's Civilization VII!",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-ada-lovelace-pack",
+  "videos": [
+   {
+    "id": 158751,
+    "video_id": "I7WvPSOKzEQ"
+   }
+  ],
+  "game_type": 1
+ },
+ {
+  "id": 376174,
+  "cover": {
+   "id": 503766,
+   "image_id": "coaspi"
+  },
+  "first_release_date": 1762214400,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 357103,
+    "company": {
+     "id": 377,
+     "name": "Firaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   },
+   {
+    "id": 357104,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Edward Teach Pack",
+  "platforms": [
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1688388,
+    "image_id": "sc106ro"
+   }
+  ],
+  "summary": "Add the leader Edward Teach to your collection in Sid Meier's Civilization VII as part of the Tides of Power DLC!",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-edward-teach-pack",
+  "videos": [
+   {
+    "id": 191565,
+    "video_id": "viukXxofQMY"
+   }
+  ],
+  "game_type": 1
+ },
+ {
+  "id": 411599,
+  "cover": {
+   "id": 587125,
+   "image_id": "cocl11"
+  },
+  "first_release_date": 1782172800,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   },
+   {
+    "id": 16,
+    "name": "Turn-based strategy (TBS)"
+   },
+   {
+    "id": 24,
+    "name": "Tactical"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 405262,
+    "company": {
+     "id": 377,
+     "name": "Firaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   },
+   {
+    "id": 405263,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Sengoku Japan Pack",
+  "platforms": [
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1887758,
+    "image_id": "sc14glq"
+   },
+   {
+    "id": 1887760,
+    "image_id": "sc14gls"
+   },
+   {
+    "id": 1887761,
+    "image_id": "sc14glt"
+   },
+   {
+    "id": 1887759,
+    "image_id": "sc14glr"
+   }
+  ],
+  "summary": "The Sengoku Japan civilization is now available in Sid Meier's Civilization VII as part of the Brush and Blade Collection DLC!",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-sengoku-japan-pack",
+  "videos": [
+   {
+    "id": 191558,
+    "video_id": "IdaAz6ZDch0"
+   }
+  ],
+  "game_type": 1
+ },
+ {
+  "id": 360535,
+  "cover": {
+   "id": 478890,
+   "image_id": "coa9ii"
+  },
+  "first_release_date": 1753142400,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 336286,
+    "company": {
+     "id": 377,
+     "name": "Firaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   },
+   {
+    "id": 336287,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Genghis Khan Pack",
+  "platforms": [
+   {
+    "id": 169,
+    "name": "Xbox Series X|S"
+   },
+   {
+    "id": 48,
+    "name": "PlayStation 4"
+   },
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 167,
+    "name": "PlayStation 5"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   },
+   {
+    "id": 49,
+    "name": "Xbox One"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1609064,
+    "image_id": "scyhk8"
+   }
+  ],
+  "summary": "Add the leader Genghis Khan to your collection in Sid Meier's Civilization VII as part of the Right to Rule Collection DLC!",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-genghis-khan-pack",
+  "videos": [
+   {
+    "id": 158745,
+    "video_id": "0ULKVZkJj_M"
+   }
+  ],
+  "game_type": 1
+ },
+ {
+  "id": 360530,
+  "artworks": [
+   {
+    "id": 193709,
+    "image_id": "ar45gt"
+   }
+  ],
+  "cover": {
+   "id": 478879,
+   "image_id": "coa9i7"
+  },
+  "first_release_date": 1741046400,
+  "game_modes": [
+   {
+    "id": 1,
+    "name": "Single player"
+   },
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   }
+  ],
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   },
+   {
+    "id": 16,
+    "name": "Turn-based strategy (TBS)"
+   }
+  ],
+  "involved_companies": [
+   {
+    "id": 336269,
+    "company": {
+     "id": 26574,
+     "name": "Fireaxis Games"
+    },
+    "developer": true,
+    "publisher": false
+   },
+   {
+    "id": 336270,
+    "company": {
+     "id": 20228,
+     "name": "2K"
+    },
+    "developer": false,
+    "publisher": true
+   }
+  ],
+  "name": "Sid Meier's Civilization VII: Great Britain Pack",
+  "platforms": [
+   {
+    "id": 169,
+    "name": "Xbox Series X|S"
+   },
+   {
+    "id": 48,
+    "name": "PlayStation 4"
+   },
+   {
+    "id": 3,
+    "name": "Linux"
+   },
+   {
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "id": 167,
+    "name": "PlayStation 5"
+   },
+   {
+    "id": 14,
+    "name": "Mac"
+   },
+   {
+    "id": 49,
+    "name": "Xbox One"
+   }
+  ],
+  "screenshots": [
+   {
+    "id": 1609059,
+    "image_id": "scyhk3"
+   }
+  ],
+  "summary": "Add the Great Britain civilization for The Modern Age to your collection in Sid Meier's Civilization VII!",
+  "url": "https://www.igdb.com/games/sid-meiers-civilization-vii-great-britain-pack",
+  "videos": [
+   {
+    "id": 158753,
+    "video_id": "u8uzhsP3-pI"
+   }
+  ],
+  "game_type": 1
+ }
+]
