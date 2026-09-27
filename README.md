@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="brand/banner.png" alt="Silicon ROM Browser" width="100%">
+  <img src="https://im-that-guy-16.github.io/app-artwork/assets/SiliconRomBrowser/brand/banner.png" alt="Silicon ROM Browser" width="100%">
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 ## Overview
 
 A console-style game launcher for macOS. It began as a fork of
-[SwitchLoader](https://gitlab.com/Prism_16/SwitchLoader), keeping only the library
+[SwitchLoader](https://github.com/Im-That-Guy-16/SwitchLoader), keeping only the library
 view and metadata logic — everything Switch-specific is gone.
 
 ## Features
